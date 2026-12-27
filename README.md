@@ -1,17 +1,15 @@
 # Hey, I'm Gary 👋
 
-I’m a software engineer, founder, and technical advisor based in Southern California. I care about understanding how a business works, figuring out what’s worth building, and turning that into software people rely on.
+I'm a software engineer based in Southern California, currently at Anduril.
 
-Through my own company, I help businesses outside the tech industry build software and the teams behind it. Much of that work has been with law firms, working closely with people who know their field deeply and need a technical partner to move things forward. I stay hands-on: mentoring engineers, establishing development practices, and leading delivery.
+I like understanding how a business works, figuring out what is worth building, and turning that into software people rely on.
 
-My background spans co-founding startups and building systems at Amazon and Panasonic Avionics. Working across those settings has shaped how I approach product development: understand the problem, make thoughtful tradeoffs, and give the team a clear path to ship. I’m joining Anduril in October 2026.
+Before this, I ran my own company, helping businesses outside the tech industry build software and the teams behind it. Much of that work was with law firms. I also co-founded startups and built systems at Amazon and Panasonic Avionics.
 
-Away from the keyboard, you’ll often find me at a baseball game.
+Away from the keyboard, you'll often find me at a baseball game.
 
-If you’re looking for a technical partner to help shape a product or grow an engineering team, I’d love to hear from you.
-
-### Say hi
+I'm always happy to talk about products, engineering teams, or baseball. Feel free to say hi!
 
 - 🌐 [laigary.com](https://laigary.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/imgarylai/)
-- 𝕏 [@imgarylai](https://twitter.com/imgarylai)
+- 𝕏 [@imgarylai](https://x.com/imgarylai)
